@@ -1,5 +1,7 @@
 # Oortfall Engine
 
+[![Python Tests](https://github.com/Efowski/oortfall-engine/actions/workflows/tests.yml/badge.svg)](https://github.com/Efowski/oortfall-engine/actions/workflows/tests.yml)
+
 **A modular Python simulation engine for a space 4X strategy game.**
 
 Oortfall is an independently developed space strategy game focused on exploration, procedural world generation, and deep simulation mechanics.
