@@ -1,0 +1,45 @@
+
+# Virtual environments
+.venv/
+venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+
+# Generated game data
+/galaxy.json
+/game_state.json
+/orders.json
+/new_game.json
+/simulation_status.json
+/simulation_control.json
+/simulation.lock
+/*.tmp
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Default runtime data directory
+/data/
